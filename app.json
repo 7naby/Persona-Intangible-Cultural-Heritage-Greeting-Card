@@ -1,0 +1,22 @@
+{
+  "pages": [
+    "pages/index/index",
+    "pages/test/test"
+  ],
+  "subPackages": [
+    {
+      "root": "packageCard",
+      "pages": [
+        "pages/card/card"
+      ]
+    }
+  ],
+  "window": {
+    "navigationBarTitleText": "性格非遗贺卡",
+    "navigationBarBackgroundColor": "#fdf6ee",
+    "navigationBarTextStyle": "black",
+    "backgroundColor": "#f5f0eb"
+  },
+  "style": "v2",
+  "sitemapLocation": "sitemap.json"
+}

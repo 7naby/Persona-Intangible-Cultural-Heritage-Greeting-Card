@@ -1,0 +1,29 @@
+<!-- pages/index/index.wxml -->
+<view class="container">
+  <view class="hero">
+    <view class="logo">🏮</view>
+    <text class="title">性格非遗贺卡</text>
+    <text class="subtitle">测一测你的守护非遗，生成专属心意卡</text>
+  </view>
+  
+  <view class="features">
+    <view class="feature-item">
+      <text class="icon">🧠</text>
+      <text>性格测试</text>
+    </view>
+    <view class="feature-item">
+      <text class="icon">🎨</text>
+      <text>非遗匹配</text>
+    </view>
+    <view class="feature-item">
+      <text class="icon">💌</text>
+      <text>生成贺卡</text>
+    </view>
+  </view>
+
+  <button class="start-btn" bindtap="startTest">开始测试</button>
+  
+  <view class="privacy-tip">
+    <text>🔒 纯本地工具 · 信息不上传云端</text>
+  </view>
+</view>

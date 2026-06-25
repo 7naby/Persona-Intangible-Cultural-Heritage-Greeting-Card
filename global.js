@@ -1,0 +1,8 @@
+// config/global.js
+export const GLOBAL_CONFIG = {
+  CANVAS_WIDTH: 750,
+  CANVAS_HEIGHT: 1334,
+  GREETING_MAX_LENGTH: 50,
+  PROGRESS_EXPIRE_TIME: 7 * 24 * 60 * 60 * 1000,
+  HERITAGE_COUNT: 7
+};

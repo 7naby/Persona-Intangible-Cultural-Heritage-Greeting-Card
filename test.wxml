@@ -1,0 +1,47 @@
+<!-- pages/test/test.wxml -->
+<view class="container">
+  <!-- 进度条 -->
+  <view class="progress-container">
+    <view class="progress-bar">
+      <view class="progress-fill" style="{{progressStyle}}"></view>
+    </view>
+    <text class="progress-text">{{currentIndex + 1}} / {{totalQuestions}}</text>
+  </view>
+
+  <!-- 题目展示 -->
+  <view class="question-container" wx:if="{{questions.length > 0}}">
+    <text class="question-number">第 {{currentIndex + 1}} 题</text>
+    <text class="question-text">{{questions[currentIndex].question}}</text>
+  </view>
+
+  <!-- 选项列表 -->
+  <view class="options-container">
+    <!-- 
+      ★ 关键：所有属性必须写在 <view> 标签内部，用空格分隔
+      wx:for 循环当前题目的选项列表
+      wx:key="index" 表示用索引作为唯一标识
+      data-index="{{index}}" 把当前选项的索引传给点击事件
+    -->
+    <view 
+      wx:for="{{questions[currentIndex].options}}" 
+      wx:key="index"
+      class="option-item {{selectedIndex === index ? 'selected' : ''}}"
+      data-index="{{index}}"
+      bindtap="handleOptionSelect"
+    >
+      <view class="option-marker">{{ item.marker }}</view>
+      <text class="option-text">{{ item.text }}</text>
+    </view>
+  </view>
+
+  <!-- 按钮 -->
+  <view class="button-container">
+    <button 
+      class="next-btn {{selectedIndex === -1 ? 'disabled' : ''}}"
+      bindtap="handleNext"
+      disabled="{{selectedIndex === -1}}"
+    >
+      {{currentIndex === totalQuestions - 1 ? '✨ 查看结果' : '下一题 →'}}
+    </button>
+  </view>
+</view>
